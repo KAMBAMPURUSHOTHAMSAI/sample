@@ -1,0 +1,168 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0a1f44, #0c2b5a);
+    color: white;
+    overflow-x: hidden;
+}
+
+/* ================= BACKGROUND DOTS ================= */
+.bg-animation {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background-image: radial-gradient(circle, rgba(255,255,255,0.2) 1px, transparent 1px);
+    background-size: 80px 80px;
+    z-index: -1;
+}
+
+/* ================= NAVBAR ================= */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+}
+
+.logo {
+    font-size: 24px;
+    color: #4da6ff
+}
+
+.logo span {
+    font-weight: bold;
+    background-color: #4da6ff;
+    color: white;
+    padding: 5px;
+}
+
+nav a {
+    margin: 0 12px;
+    text-decoration: none;
+    color: #ddd;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #4da6ff;
+}
+
+/* Right side */
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Buttons */
+.btn {
+    background: linear-gradient(45deg, #4da6ff, #0066ff);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+
+
+.moon {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background: white;
+    color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ================= HERO ================= */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 5%;
+    flex-wrap: wrap;
+}
+
+/* Image */
+.hero-img {
+    flex: 1 1 400px;
+    text-align: center;
+    position: relative;
+}
+
+.hero-img img {
+    width: 80%;
+    max-width: 420px;
+    filter: drop-shadow(0 0 30px rgba(77,166,255,0.5));
+}
+
+/* Glow effect */
+.hero-img::before {
+    content: "";
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, rgba(77,166,255,0.3), transparent);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: -1;
+}
+
+/* Content */
+.hero-content {
+    flex: 1 1 400px;
+    max-width: 550px;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.hero-content h2 {
+    font-size: 36px;
+    color: #4da6ff;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    color: #ccc;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* Social icons */
+.social i {
+    margin-right: 12px;
+    color: #4da6ff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.social i:hover {
+    transform: scale(1.2);
+}
+
+/* Buttons */
+.buttons {
+    margin-top: 20px;
+}
+
+.buttons button {
+    margin-right: 10px;
+}

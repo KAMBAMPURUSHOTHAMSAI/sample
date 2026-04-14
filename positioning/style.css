@@ -1,0 +1,18 @@
+header{
+    position: sticky;
+    top: 0;
+    background-color: #333;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    font-family: Arial;
+    font-size: 25px;
+}
+p{
+    font-size: 35px;
+    font-family: Arial;
+}
+img{
+    width: 100%;
+    height: auto;
+}

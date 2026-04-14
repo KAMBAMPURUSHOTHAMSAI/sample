@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universal Registration Form</title>
+</head>
+<body>
+<h1>Universal Registration & Management Form</h1>
+<hr>
+<form>
+<fieldset>
+    <legend><h2>Personal Details</h2></legend>
+    <label for="fullName">Full Name:</label>
+    <input type="text" ><br><br>
+    <label for="email">Email:</label>
+    <input type="email" ><br><br>
+    <label for="phone">Phone Number:</label>
+    <input type="number" ><br><br>
+    <label for="dateOfBirth">Date of Birth:</label>
+    <input type="date" ><br><br>
+    <label>Gender:</label>
+    <input type="radio" name="Gender" >
+    <label for="male">Male</label>
+    <input type="radio" name="Gender" >
+    <label for="female">Female</label>
+    <input type="radio" name="Gender" >
+    <label for="other">Other</label><br><br>
+    <label for="maritalStatus">Marital Status:</label>
+    <select id="maritalStatus">
+        <option value="">--Select--</option>
+        <option value="single">Single</option>
+        <option value="married">Married</option>
+    </select>
+</fieldset>
+<br>
+<fieldset>
+    <legend><h2>Education Details</h2></legend>
+    <label for="qualification">Highest Qualification:</label>
+    <select id="qualification">
+        <option value="">--Select Qualification--</option>
+        <option value="btech">B.Tech</option>
+        <option value="mtech">M.Tech</option>
+        <option value="degree">Degree</option>
+    </select><br><br>
+    <label for="collegeName">College Name:</label>
+    <input type="text" ><br><br>
+    <label for="yearOfPassing">Year of Passing:</label>
+    <input type="number" ><br><br>
+    <label for="percentage">Percentage:</label>
+    <input type="number" >
+</fieldset>
+<br>
+<fieldset>
+    <legend><h2>Professional Details</h2></legend>
+    <label for="experience">Experience (Years):</label>
+    <input type="number" ><br><br>
+    Skills:
+    <input type="checkbox"> HTML
+    <input type="checkbox"> CSS
+    <input type="checkbox"> JavaScript
+    <input type="checkbox"> Python
+    <input type="checkbox"> React<br><br>
+    <label for="currentCompany">Current Company:</label>
+    <input type="text" ><br><br>
+    <label for="expectedSalary">Expected Salary:</label>
+    <input type="number" >
+</fieldset>
+<br>
+<fieldset>
+    <legend><h2>Account Setup</h2></legend>
+    <label for="username">Username:</label>
+    <input type="text" ><br><br>
+    <label for="password">Password:</label>
+    <input type="password" ><br><br>
+    <label for="confirmPassword">Confirm Password:</label>
+    <input type="password" ><br><br>
+    <label for="securityQuestion">Security Question:</label>
+    <select id="securityQuestion">
+        <option value="pet">Your Pet Name?</option>
+        <option value="birthplace">Your Birthplace?</option>
+    </select><br><br>
+    <label for="Answer">Answer:</label>
+    <input type="text" >
+</fieldset>
+<br>
+<fieldset>
+    <legend><h2>Address Details</h2></legend>
+    <label for="addressLine">Address Line:</label>
+    <textarea rows="3" cols="30" ></textarea><br><br>
+    <label for="city">City:</label>
+    <input type="text" ><br><br>
+    <label for="state">State:</label>
+    <input type="text"><br><br>
+    <label for="pincode">Pincode:</label>
+    <input type="number"><br><br>
+    <label for="country">Country:</label>
+    <input type="text" >
+</fieldset>
+<br>
+<fieldset>
+    <legend><h2>Emergency Contact</h2></legend>
+    <label for="emergencyName">Contact Person Name:</label>
+    <input type="text" ><br><br>
+    <label for="relationship">Relationship:</label>
+    <input type="text" ><br><br>
+    <label for="emergencyPhone">Emergency Phone:</label>
+    <input type="tel" >
+</fieldset>
+<br>
+<fieldset>
+    <legend><h2>Upload Documents</h2></legend>
+    <label for="resume">Upload Resume:</label>
+    <input type="file"><br><br>
+    <label for="profilePhoto">Upload Profile Photo:</label>
+    <input type="file">
+</fieldset>
+<br>
+<fieldset>
+    <legend><h2>Declaration</h2></legend>
+
+    <input type="checkbox"> I hereby declare that the above information is true and correct.
+</fieldset>
+<br>
+<input type="submit" value="Submit Registration">
+<input type="reset" value="Reset Form">
+<hr>
+<p>© 2026 Universal Registration System</p>
+</form>
+</body>
+</html>

@@ -1,0 +1,90 @@
+header{
+    background-color: #333;
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo{
+  color: white;
+  font-size:25px;
+  padding:10px;
+}
+*{
+    font-family: Arial, Helvetica, sans-serif;
+  text-align:center;
+}
+nav > ul{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style:none;
+}
+nav > ul>li > a{
+   text-decoration:none;
+    color: white;
+    padding:10px;
+}
+.profile{
+    background: linear-gradient(to right, #049cb7, #394145);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding:30px;
+    color:white;
+}
+.profile>h2>span{
+  color:yellow;
+}
+.about{
+  text-align:center;
+}
+.skills{
+  text-align:center;
+}
+.skills>ul{
+  list-style:none;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+.skills>ul>li{
+  background-color:lightgrey;
+  margin:10px;
+  border-radius:5px;
+  width:400px;
+  padding:10px;
+}
+.projects{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+.project{
+  background-color:lightgrey;
+  margin:10px;
+  border-radius:5px;
+  width:550px;
+  padding:10px;
+}
+.contact{
+    padding: 15px;
+}
+input,textarea{
+  width:550px;
+  text-align:start;
+  padding:18px;
+}
+button{
+    background-color: #dde109;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+footer{
+    background-color: #333;
+    color: white;  
+    text-align: center;
+    padding: 8px;
+}
